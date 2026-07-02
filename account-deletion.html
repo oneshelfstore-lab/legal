@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Your Account - Oneshelf</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #334155;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f8fafc;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+        }
+        h1 { color: #166534; font-size: 2.25rem; margin-bottom: 8px; font-weight: 800; }
+        h2 {
+            color: #1e293b; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;
+            border-bottom: 2px solid #f1f5f9; padding-bottom: 8px;
+        }
+        p, li { font-size: 1rem; margin-bottom: 12px; }
+        ol, ul { padding-left: 22px; margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+        th, td { border: 1px solid #e2e8f0; padding: 10px 12px; text-align: left; }
+        th { background-color: #f0fdf4; color: #166534; }
+        .box {
+            background-color: #f0fdf4; border-left: 4px solid #16a34a;
+            padding: 16px; margin: 24px 0; border-radius: 4px;
+        }
+        a { color: #16a34a; }
+        .footer { margin-top: 48px; text-align: center; font-size: 0.875rem; color: #64748b; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Delete Your Oneshelf Account</h1>
+        <p><strong>Developer:</strong> Oneshelf &nbsp;|&nbsp; <strong>App:</strong> Oneshelf (com.kiranastore.app)</p>
+        <p>This page explains how to request deletion of your Oneshelf account and the data associated with it.</p>
+
+        <h2>Option 1 — Delete from inside the app (fastest)</h2>
+        <ol>
+            <li>Open the Oneshelf app and sign in.</li>
+            <li>Go to the <strong>Profile &rarr; Settings</strong> screen.</li>
+            <li>Tap <strong>Delete Account</strong>.</li>
+            <li>We verify it&rsquo;s you with a one-time code (OTP) sent to your registered number.</li>
+            <li>Your account is then <strong>scheduled for deletion</strong> and you are signed out.</li>
+        </ol>
+
+        <div class="box">
+            <strong>You can change your mind.</strong> Your account stays recoverable for a
+            <strong>grace period (about 15 days)</strong>. Simply sign in again during that time to cancel the
+            deletion — nothing is removed until the grace period ends.
+        </div>
+
+        <h2>Before you can delete</h2>
+        <p>To protect your money and any orders in progress, deletion is paused until the following are cleared.
+        The app tells you exactly what (if anything) applies to you:</p>
+        <ul>
+            <li>Active <strong>subscriptions</strong> are cancelled.</li>
+            <li>Any <strong>unpaid subscription bill</strong> is settled.</li>
+            <li>Any <strong>bulk order with a paid advance</strong> (balance due) is completed or cancelled.</li>
+            <li>Any <strong>order in progress</strong> is delivered or cancelled.</li>
+            <li>Any <strong>wallet balance</strong> you topped up is refunded to your original payment method;
+                promotional credit is forfeited.</li>
+        </ul>
+
+        <h2>Option 2 — Request deletion by email</h2>
+        <p>If you can no longer access the app, email us and we will process your request:</p>
+        <div class="box">
+            ✉️ <strong>Email:</strong> <a href="mailto:oneshelfstore@gmail.com?subject=Account%20Deletion%20Request">oneshelfstore@gmail.com</a><br>
+            <strong>Subject:</strong> Account Deletion Request<br>
+            <strong>Include:</strong> the phone number registered with your account.
+        </div>
+        <p>We will verify your identity and complete the deletion within <strong>7 business days</strong>.</p>
+
+        <h2>What gets deleted</h2>
+        <table>
+            <tr><th>Data</th><th>What happens</th></tr>
+            <tr><td>Name, email, profile photo</td><td>Permanently deleted</td></tr>
+            <tr><td>Phone number / login credential</td><td>Permanently deleted (Firebase sign-in credential removed)</td></tr>
+            <tr><td>Saved delivery addresses</td><td>Permanently deleted</td></tr>
+            <tr><td>Push notification tokens</td><td>Permanently deleted</td></tr>
+            <tr><td>Saved cart &amp; favourites</td><td>Permanently deleted</td></tr>
+            <tr><td>Uploaded photos (profile, bulk-order lists)</td><td>Permanently deleted</td></tr>
+            <tr><td>Wallet balance</td><td>Top-up money refunded to source; promotional credit forfeited</td></tr>
+        </table>
+
+        <h2>What we keep (and why)</h2>
+        <table>
+            <tr><th>Data</th><th>Reason</th><th>Retention</th></tr>
+            <tr><td>Order &amp; tax-invoice records (anonymised)</td><td>Required for GST and financial/legal compliance under Indian law</td><td>As required by applicable tax law (typically up to 8 years), in anonymised form not linked to your personal identity</td></tr>
+        </table>
+
+        <p>After deletion, your personal information is no longer linked to these records.</p>
+
+        <div class="footer">
+            <p>&copy; 2026 Oneshelf. All Rights Reserved. &nbsp;|&nbsp; <a href="privacy-policy.html">Privacy Policy</a></p>
+        </div>
+    </div>
+</body>
+</html>
